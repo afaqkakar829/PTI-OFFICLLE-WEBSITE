@@ -1,0 +1,8 @@
+{
+  "name": "PTI Official Concept Portal",
+  "description": "A high-performance, modern conceptual website for Pakistan Tehreek-e-Insaf (PTI) featuring news updates, manifesto insights, and a Gemini-powered interactive assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
